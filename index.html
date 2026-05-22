@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Nauti HQ & Grill | Premium Beachfront Dining Barbados | Sunset Seafood Restaurant</title>
+  <meta name="description" content="Nauti HQ & Grill - Beachfront dining in Saint James, Barbados. Fresh lobster rolls, fish tacos, mahi-mahi with stunning sunset views. Rated 4.6 stars. Book your table today.">
+  <meta name="keywords" content="beachfront restaurant Barbados, Saint James seafood, sunset dining Barbados, Nauti HQ, lobster rolls Barbados, fish tacos, beach grill">
+  <meta name="author" content="Nauti HQ & Grill">
+  <meta name="robots" content="index, follow">
+  
+  <!-- Open Graph / Social Media -->
+  <meta property="og:title" content="Nauti HQ & Grill | Beachfront Dining & Sunset Grill Barbados">
+  <meta property="og:description" content="Fresh Caribbean seafood, ocean views, and sunset vibes at Mount Standfast, Saint James. Rated 4.6★.">
+  <meta property="og:type" content="restaurant">
+  <meta property="og:url" content="https://www.nautihqgrill.com">
+  <meta property="og:image" content="https://images.pexels.com/photos/260922/pexels-photo-260922.jpeg?w=1200">
+  
+  <!-- Preconnect & Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #FDF8F0;
+      color: #1e2a2e;
+      line-height: 1.5;
+      overflow-x: hidden;
+    }
+    h1, h2, h3, h4, .logo {
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    :root {
+      --navy: #0B2B40;
+      --sunset: #E76F2D;
+      --sand: #E8DCC6;
+      --soft-white: #FFFBF5;
+      --charcoal: #2C3E42;
+      --gold: #F4A261;
+    }
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 28px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 28px;
+      border-radius: 50px;
+      font-weight: 600;
+      transition: all 0.3s ease;
+      cursor: pointer;
+      border: none;
+      font-size: 1rem;
+      text-decoration: none;
+      justify-content: center;
+    }
+    .btn-primary {
+      background: var(--navy);
+      color: white;
+      box-shadow: 0 8px 20px rgba(11,43,64,0.2);
+    }
+    .btn-primary:hover {
+      background: #1e4a60;
+      transform: translateY(-3px);
+    }
+    .btn-secondary {
+      background: var(--sunset);
+      color: white;
+    }
+    .btn-secondary:hover {
+      background: #c55a1c;
+      transform: translateY(-3px);
+    }
+    .btn-outline {
+      background: transparent;
+      border: 2px solid var(--navy);
+      color: var(--navy);
+    }
+    .btn-outline:hover {
+      background: var(--navy);
+      color: white;
+    }
+    .section-title {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+      position: relative;
+      display: inline-block;
+    }
+    .section-title:after {
+      content: '';
+      position: absolute;
+      bottom: -10px;
+      left: 0;
+      width: 80px;
+      height: 4px;
+      background: var(--sunset);
+      border-radius: 4px;
+    }
+    .text-center { text-align: center; }
+    .flex-center { display: flex; justify-content: center; }
+    .grid-3, .grid-menu {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 32px;
+    }
+    @media (max-width: 768px) {
+      .container { padding: 0 20px; }
+      .section-title { font-size: 2rem; }
+    }
+    .header {
+      position: sticky;
+      top: 0;
+      background: rgba(255,251,245,0.96);
+      backdrop-filter: blur(12px);
+      box-shadow: 0 2px 20px rgba(0,0,0,0.05);
+      z-index: 1000;
+      padding: 16px 0;
+    }
+    .nav-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo {
+      font-size: 1.8rem;
+      font-weight: 800;
+      color: var(--navy);
+      text-decoration: none;
+    }
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      align-items: center;
+    }
+    .nav-links a {
+      text-decoration: none;
+      color: var(--charcoal);
+      font-weight: 500;
+      transition: 0.2s;
+      cursor: pointer;
+    }
+    .nav-links a:hover { color: var(--sunset); }
+    .hamburger {
+      display: none;
+      font-size: 28px;
+      cursor: pointer;
+      background: none;
+      border: none;
+      color: var(--navy);
+    }
+    @media (max-width: 900px) {
+      .nav-links {
+        position: fixed;
+        top: 80px;
+        left: -100%;
+        width: 75%;
+        height: calc(100vh - 80px);
+        background: var(--soft-white);
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 40px 30px;
+        gap: 32px;
+        box-shadow: 4px 0 25px rgba(0,0,0,0.1);
+        transition: 0.3s;
+        z-index: 1000;
+      }
+      .nav-links.active { left: 0; }
+      .hamburger { display: block; }
+    }
+    .hero {
+      padding: 60px 0 80px;
+      background: linear-gradient(120deg, #FFF3E6 0%, #FFEAD2 100%);
+      position: relative;
+    }
+    .hero-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 48px;
+      align-items: center;
+    }
+    .hero-content { flex: 1; }
+    .hero-image {
+      flex: 1;
+      border-radius: 36px;
+      overflow: hidden;
+      box-shadow: 0 25px 40px rgba(0,0,0,0.12);
+    }
+    .hero-image img {
+      width: 100%;
+      height: auto;
+      display: block;
+      transition: transform 0.6s;
+    }
+    .hero-image:hover img { transform: scale(1.02); }
+    .rating-badge {
+      display: inline-flex;
+      background: white;
+      padding: 8px 18px;
+      border-radius: 50px;
+      gap: 12px;
+      margin-top: 20px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+      font-weight: 600;
+    }
+    .stars { color: var(--gold); letter-spacing: 2px; }
+    .menu-card, .review-card, .feature-card {
+      background: white;
+      border-radius: 28px;
+      padding: 28px 22px;
+      box-shadow: 0 12px 24px rgba(0,0,0,0.04);
+      transition: all 0.3s;
+      border: 1px solid #f0e3d4;
+    }
+    .menu-card:hover, .review-card:hover { transform: translateY(-5px); box-shadow: 0 20px 30px rgba(0,0,0,0.08); }
+    .price { font-weight: 800; color: var(--sunset); font-size: 1.3rem; margin-top: 12px; }
+    .mobile-action-bar {
+      display: none;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      background: rgba(11,43,64,0.95);
+      backdrop-filter: blur(16px);
+      padding: 12px 20px;
+      justify-content: space-around;
+      z-index: 999;
+      border-top: 1px solid rgba(255,255,255,0.2);
+    }
+    .mobile-action-bar a {
+      color: white;
+      text-decoration: none;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      font-size: 12px;
+      gap: 4px;
+    }
+    .mobile-action-bar i { font-size: 22px; }
+    @media (max-width: 640px) {
+      .mobile-action-bar { display: flex; }
+      body { padding-bottom: 70px; }
+    }
+    footer {
+      background: var(--navy);
+      color: #e9e2d4;
+      padding: 48px 0 24px;
+      margin-top: 80px;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 40px;
+    }
+    .footer-links a { color: #ddd; text-decoration: none; display: block; margin-bottom: 12px; cursor: pointer; }
+    .footer-links a:hover { color: var(--sunset); }
+    .copyright { text-align: center; margin-top: 48px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.15); }
+    .page { display: none; animation: fade 0.4s ease; }
+    .page.active-page { display: block; }
+    @keyframes fade { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+    .contact-form {
+      background: white;
+      padding: 40px;
+      border-radius: 32px;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.05);
+    }
+    .form-group { margin-bottom: 20px; }
+    .form-group input, .form-group textarea {
+      width: 100%;
+      padding: 14px 20px;
+      border-radius: 40px;
+      border: 1px solid #e0d4c6;
+      font-family: 'Inter', sans-serif;
+      font-size: 1rem;
+    }
+    .form-group input:focus, .form-group textarea:focus {
+      outline: none;
+      border-color: var(--sunset);
+      box-shadow: 0 0 0 3px rgba(231,111,45,0.1);
+    }
+    .error-msg { color: #e76f2d; font-size: 0.7rem; margin-top: 5px; }
+    .success-msg { background: #0B2B40; color: white; padding: 12px; border-radius: 30px; margin-bottom: 20px; text-align: center; }
+    .map-container { border-radius: 28px; overflow: hidden; height: 280px; margin-top: 20px; }
+    .whatsapp-float {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      background: #25D366;
+      color: white;
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 30px;
+      box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+      z-index: 1000;
+      text-decoration: none;
+    }
+    @media (max-width: 640px) { .whatsapp-float { bottom: 80px; right: 16px; width: 48px; height: 48px; font-size: 24px; } }
+    .gallery-img {
+      width: 100%;
+      height: 280px;
+      object-fit: cover;
+      border-radius: 24px;
+      transition: transform 0.3s;
+      cursor: pointer;
+    }
+    .gallery-img:hover { transform: scale(1.02); }
+  </style>
+</head>
+<body>
+<div class="header">
+  <div class="container nav-container">
+    <a href="#" class="logo" data-page="home">Nauti HQ & Grill</a>
+    <button class="hamburger" id="hamburgerBtn"><i class="fas fa-bars"></i></button>
+    <div class="nav-links" id="navLinks">
+      <a href="#" data-page="home">Home</a>
+      <a href="#" data-page="about">About</a>
+      <a href="#" data-page="menu">Menu</a>
+      <a href="#" data-page="reviews">Reviews</a>
+      <a href="#" data-page="gallery">Gallery</a>
+      <a href="#" data-page="contact">Contact</a>
+      <a href="tel:+12468331208" class="btn btn-primary" style="padding: 8px 20px;"><i class="fas fa-phone-alt"></i> Call Now</a>
+    </div>
+  </div>
+</div>
+
+<main id="main-content">
+  <!-- HOME PAGE -->
+  <div id="home-page" class="page active-page">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1 style="font-size: clamp(2rem, 7vw, 3.8rem); font-weight: 800;">Fresh Caribbean Beachfront Dining & Sunset Grill Experience in Barbados</h1>
+          <p style="font-size: 1.2rem; margin: 20px 0;">Lobster rolls, fish tacos, mahi-mahi with ocean views at Mount Standfast, Saint James.</p>
+          <div class="btn-group" style="display: flex; gap: 16px; flex-wrap: wrap;">
+            <a href="tel:+12468331208" class="btn btn-primary"><i class="fas fa-phone-alt"></i> Call to Reserve</a>
+            <a href="#" data-page="menu" class="btn btn-secondary"><i class="fas fa-utensils"></i> View Menu</a>
+          </div>
+          <div class="rating-badge"><span class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></span> <strong>4.6 ★</strong> (200+ reviews) • Beachfront Gem</div>
+        </div>
+        <div class="hero-image">
+          <img src="https://images.pexels.com/photos/260922/pexels-photo-260922.jpeg?w=800&auto=format" alt="Beachfront dining sunset Barbados" loading="eager">
+        </div>
+      </div>
+    </section>
+
+    <div class="container" style="margin: 70px auto;">
+      <div class="text-center"><h2 class="section-title">Why Guests Love Us</h2></div>
+      <div class="grid-3" style="margin-top: 48px;">
+        <div class="feature-card"><i class="fas fa-fish" style="font-size: 2.5rem; color: var(--sunset);"></i><h3>Fresh Seafood</h3><p>Daily catch, grilled lobster, and signature fish tacos.</p></div>
+        <div class="feature-card"><i class="fas fa-sun" style="font-size: 2.5rem; color: var(--sunset);"></i><h3>Sunset Beach Views</h3><p>Unforgettable West Coast sunsets right from your table.</p></div>
+        <div class="feature-card"><i class="fas fa-cocktail" style="font-size: 2.5rem; color: var(--sunset);"></i><h3>Relaxed Island Vibe</h3><p>Friendly service, beach bar, and tropical rhythm.</p></div>
+      </div>
+    </div>
+
+    <div class="container" style="margin-bottom: 60px;">
+      <div class="text-center"><h2 class="section-title">Signature Menu</h2></div>
+      <div class="grid-menu" style="margin-top: 40px;">
+        <div class="menu-card"><i class="fas fa-lobster" style="font-size: 2rem; color: var(--navy);"></i><h3>Lobster Roll</h3><p>Butter-toasted bun, fresh Caribbean lobster, lemon aioli.</p><div class="price">$32</div></div>
+        <div class="menu-card"><i class="fas fa-taco" style="font-size: 2rem; color: var(--navy);"></i><h3>Fish Tacos</h3><p>Crispy mahi-mahi, slaw, chipotle crema, tropical salsa.</p><div class="price">$18</div></div>
+        <div class="menu-card"><i class="fas fa-utensils" style="font-size: 2rem; color: var(--navy);"></i><h3>Grilled Mahi-Mahi</h3><p>Served with coconut rice & mango salsa.</p><div class="price">$28</div></div>
+      </div>
+      <div class="flex-center" style="margin-top: 32px;"><a href="#" data-page="menu" class="btn btn-outline">Explore Full Menu <i class="fas fa-arrow-right"></i></a></div>
+    </div>
+
+    <div class="container" style="background: #fff0e0; border-radius: 48px; padding: 48px 24px; margin-bottom: 50px;">
+      <div class="text-center"><h2 class="section-title">✨ Sunset Dining Experience</h2><p style="max-width: 600px; margin: 20px auto;">Romantic beachfront evenings, grill specialties, and golden hour cocktails.</p></div>
+      <div style="display: flex; justify-content: center;"><img src="https://images.pexels.com/photos/189349/pexels-photo-189349.jpeg?w=600&auto=format" alt="Sunset beach dinner" style="border-radius: 32px; width: 100%; max-width: 500px; box-shadow: 0 20px 25px -12px rgba(0,0,0,0.2);"></div>
+    </div>
+  </div>
+
+  <!-- ABOUT PAGE -->
+  <div id="about-page" class="page">
+    <div class="container" style="padding: 60px 0;">
+      <div style="max-width: 850px; margin: 0 auto;">
+        <h1 class="section-title" style="font-size: 3rem;">Beachfront Legacy</h1>
+        <p style="font-size: 1.2rem; margin-top: 30px;">Nauti HQ & Grill is a premium beachfront restaurant nestled along the tranquil shores of Mount Standfast, Saint James, Barbados. We deliver fresh, locally-inspired seafood, vibrant tropical flavors, and an unforgettable West Coast dining experience. Our open-air deck overlooks the turquoise Caribbean Sea, where sunsets paint the sky in shades of orange and gold.</p>
+        <img src="https://images.pexels.com/photos/1279330/pexels-photo-1279330.jpeg?w=800&auto=format" alt="Beach restaurant interior" style="width:100%; border-radius: 32px; margin: 40px 0;">
+        <h2>Authentic Caribbean Hospitality</h2>
+        <p>With a reputation built over years, we are a local favorite and visitor's must-visit. From succulent lobster rolls to grilled mahi-mahi, every dish celebrates the sea. Our team provides warm, attentive service in a casual-elegant setting. Whether you're celebrating a special occasion or enjoying a sunset cocktail, Nauti HQ offers the perfect blend of luxury and island ease.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- MENU PAGE -->
+  <div id="menu-page" class="page">
+    <div class="container" style="padding: 60px 0;">
+      <div class="text-center"><h1 class="section-title">Our Coastal Menu</h1><p>Fresh catches, grilled favorites & island cocktails</p></div>
+      <div class="grid-menu" style="margin-top: 48px;">
+        <div><h3 style="color: var(--navy);"><i class="fas fa-shrimp"></i> Starters</h3><div class="menu-card"><p>Conch Fritters - $14</p><p>Grilled Calamari - $16</p><p>Coconut Shrimp - $15</p></div></div>
+        <div><h3 style="color: var(--navy);"><i class="fas fa-fish"></i> Seafood Specials</h3><div class="menu-card"><p>Grilled Lobster Tail - $45</p><p>Seafood Paella - $34</p><p>Whole Fried Snapper - $38</p></div></div>
+        <div><h3 style="color: var(--navy);"><i class="fas fa-fire"></i> Grilled Favorites</h3><div class="menu-card"><p>Jerk Chicken - $22</p><p>Ribeye Steak - $36</p><p>BBQ Pork Ribs - $28</p></div></div>
+        <div><h3 style="color: var(--navy);"><i class="fas fa-taco"></i> Tacos & Bites</h3><div class="menu-card"><p>Fish Tacos (2) - $18</p><p>Lobster Tacos - $24</p><p>Shrimp Baja Tacos - $20</p></div></div>
+        <div><h3 style="color: var(--navy);"><i class="fas fa-cocktail"></i> Drinks</h3><div class="menu-card"><p>Sunset Rum Punch - $12</p><p>Pina Colada - $11</p><p>Local Beer - $6</p></div></div>
+        <div><h3 style="color: var(--navy);"><i class="fas fa-star"></i> Signature Dishes</h3><div class="menu-card"><p>Mahi-Mahi with Mango Salsa - $28</p><p>Lobster Roll (full) - $32</p><p>Caribbean Curry Shrimp - $26</p></div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- REVIEWS PAGE -->
+  <div id="reviews-page" class="page">
+    <div class="container" style="padding: 60px 0;">
+      <div class="text-center"><h1 class="section-title">Guest Experiences</h1><div class="stars" style="font-size: 2rem;">★★★★½</div><p style="font-size:1.2rem;">Rated 4.6 ★ from 200+ happy diners</p></div>
+      <div class="grid-3" style="margin-top: 48px;">
+        <div class="review-card"><div class="stars">★★★★★</div><p>"Best sunset dinner in Barbados! The lobster roll was incredible and service impeccable."</p><h4>— Sarah M.</h4></div>
+        <div class="review-card"><div class="stars">★★★★★</div><p>"Fresh fish tacos and beachfront vibes. A true gem in Saint James."</p><h4>— James L.</h4></div>
+        <div class="review-card"><div class="stars">★★★★½</div><p>"Amazing views, friendly staff, and the grilled mahi-mahi is unforgettable."</p><h4>— Chloe R.</h4></div>
+        <div class="review-card"><div class="stars">★★★★★</div><p>"Romantic atmosphere, delicious seafood, and the sunset was magical."</p><h4>— David & Anna</h4></div>
+        <div class="review-card"><div class="stars">★★★★★</div><p>"Great local spot, fantastic rum punch, will come back!"</p><h4>— Michael B.</h4></div>
+      </div>
+      <div class="flex-center" style="margin-top: 40px;"><a href="https://maps.app.goo.gl/hzqFAe5kLfkXsqPT7" target="_blank" class="btn btn-secondary"><i class="fab fa-google"></i> View all Google Reviews</a></div>
+    </div>
+  </div>
+
+  <!-- GALLERY PAGE -->
+  <div id="gallery-page" class="page">
+    <div class="container" style="padding: 60px 0;">
+      <div class="text-center"><h1 class="section-title">Moments at Nauti HQ</h1><p>Ocean views, grilled specialties, and tropical bliss</p></div>
+      <div class="grid-3" style="margin-top: 40px;">
+        <img src="https://images.pexels.com/photos/260922/pexels-photo-260922.jpeg?w=400&auto=format" class="gallery-img" alt="Beach dining">
+        <img src="https://images.pexels.com/photos/1279330/pexels-photo-1279330.jpeg?w=400&auto=format" class="gallery-img" alt="Restaurant interior">
+        <img src="https://images.pexels.com/photos/189349/pexels-photo-189349.jpeg?w=400&auto=format" class="gallery-img" alt="Sunset view">
+        <img src="https://images.pexels.com/photos/842571/pexels-photo-842571.jpeg?w=400&auto=format" class="gallery-img" alt="Seafood platter">
+        <img src="https://images.pexels.com/photos/699953/pexels-photo-699953.jpeg?w=400&auto=format" class="gallery-img" alt="Cocktail by beach">
+        <img src="https://images.pexels.com/photos/1078884/pexels-photo-1078884.jpeg?w=400&auto=format" class="gallery-img" alt="Grilled fish">
+      </div>
+    </div>
+  </div>
+
+  <!-- CONTACT PAGE -->
+  <div id="contact-page" class="page">
+    <div class="container" style="padding: 60px 0;">
+      <div class="text-center"><h1 class="section-title">Reserve Your Beachside Table</h1><p>Call, WhatsApp or visit us directly</p></div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; margin-top: 40px;">
+        <div>
+          <div style="background: white; border-radius: 32px; padding: 30px;">
+            <h3><i class="fas fa-map-marker-alt"></i> Location</h3>
+            <p>Hwy 1B, Mount Standfast, Saint James, Barbados</p>
+            <p><i class="fas fa-phone"></i> +1 246-833-1208</p>
+            <p><i class="far fa-clock"></i> Daily: 11:00 AM – 10:00 PM</p>
+            <div class="btn-group" style="margin: 20px 0;"><a href="tel:+12468331208" class="btn btn-primary"><i class="fas fa-phone"></i> Call Now</a><a href="https://maps.app.goo.gl/hzqFAe5kLfkXsqPT7" target="_blank" class="btn btn-outline">Directions</a></div>
+          </div>
+          <div class="map-container"><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3876.750!2d-59.638!3d13.195!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8c43f2c5c9e8b8b1%3A0x8b5b7c2e9b1c4f0d!2sMount%20Standfast%2C%20Saint%20James%2C%20Barbados!5e0!3m2!1sen!2s!4v1678900000000!5m2!1sen!2s" width="100%" height="100%" style="border:0;" allowfullscreen=""></iframe></div>
+        </div>
+        <div class="contact-form">
+          <h3>Send an Inquiry</h3>
+          <div id="contactSuccess" style="display: none;" class="success-msg">✔️ Thank you! We'll reply soon.</div>
+          <form id="contactForm">
+            <div class="form-group"><input type="text" id="cname" placeholder="Full Name *"><div id="cnameError" class="error-msg"></div></div>
+            <div class="form-group"><input type="email" id="cemail" placeholder="Email *"><div id="cemailError" class="error-msg"></div></div>
+            <div class="form-group"><input type="tel" id="cphone" placeholder="Phone Number"><div id="cphoneError" class="error-msg"></div></div>
+            <div class="form-group"><textarea rows="4" id="cmsg" placeholder="Your message *"></textarea><div id="cmsgError" class="error-msg"></div></div>
+            <button type="submit" class="btn btn-primary" style="width:100%">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div><h3 style="font-family:Playfair Display;">Nauti HQ & Grill</h3><p>Hwy 1B, Mount Standfast, Saint James, Barbados</p><p>+1 246-833-1208</p></div>
+      <div class="footer-links"><h4>Explore</h4><a href="#" data-page="home">Home</a><a href="#" data-page="about">About</a><a href="#" data-page="menu">Menu</a><a href="#" data-page="reviews">Reviews</a><a href="#" data-page="gallery">Gallery</a><a href="#" data-page="contact">Contact</a></div>
+      <div><h4>Hours</h4><p>Mon-Sun: 11am – 10pm</p><p>Happy Hour: 5pm – 6:30pm</p></div>
+    </div>
+    <div class="copyright">© 2026 Nauti HQ & Grill | Premium Beachfront Dining Barbados | Sunset & Seafood</div>
+  </div>
+</footer>
+
+<div class="mobile-action-bar">
+  <a href="tel:+12468331208"><i class="fas fa-phone-alt"></i><span>Call</span></a>
+  <a href="https://maps.app.goo.gl/hzqFAe5kLfkXsqPT7" target="_blank"><i class="fas fa-directions"></i><span>Navigate</span></a>
+  <a href="#" data-page="menu"><i class="fas fa-utensils"></i><span>Menu</span></a>
+</div>
+<a href="https://wa.me/12468331208" class="whatsapp-float" target="_blank"><i class="fab fa-whatsapp"></i></a>
+
+<script>
+  const pages = ['home', 'about', 'menu', 'reviews', 'gallery', 'contact'];
+  function showPage(pageId) {
+    pages.forEach(p => { const el = document.getElementById(`${p}-page`); if(el) el.classList.remove('active-page'); });
+    const active = document.getElementById(`${pageId}-page`);
+    if(active) active.classList.add('active-page');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    document.title = `Nauti HQ & Grill | ${pageId.charAt(0).toUpperCase() + pageId.slice(1)} | Beachfront Dining Barbados`;
+  }
+  document.querySelectorAll('[data-page]').forEach(link => {
+    link.addEventListener('click', (e) => {
+      e.preventDefault();
+      const page = link.getAttribute('data-page');
+      if(pages.includes(page)) { showPage(page); document.getElementById('navLinks')?.classList.remove('active'); if(document.querySelector('#hamburgerBtn i')) document.querySelector('#hamburgerBtn i').className = 'fas fa-bars'; }
+    });
+  });
+  document.getElementById('hamburgerBtn')?.addEventListener('click', () => {
+    const nav = document.getElementById('navLinks'); nav.classList.toggle('active');
+    const icon = document.querySelector('#hamburgerBtn i');
+    icon.className = nav.classList.contains('active') ? 'fas fa-times' : 'fas fa-bars';
+  });
+  const contactForm = document.getElementById('contactForm');
+  if(contactForm){
+    contactForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      let valid = true;
+      const name = document.getElementById('cname').value.trim();
+      const email = document.getElementById('cemail').value.trim();
+      const msg = document.getElementById('cmsg').value.trim();
+      document.getElementById('cnameError').innerText = ''; document.getElementById('cemailError').innerText = ''; document.getElementById('cmsgError').innerText = '';
+      if(!name) { document.getElementById('cnameError').innerText = 'Name required'; valid=false; }
+      if(!email) { document.getElementById('cemailError').innerText = 'Email required'; valid=false; } else if(!/^\S+@\S+\.\S+$/.test(email)) { document.getElementById('cemailError').innerText = 'Valid email needed'; valid=false; }
+      if(!msg) { document.getElementById('cmsgError').innerText = 'Message required'; valid=false; }
+      if(valid){
+        document.getElementById('contactSuccess').style.display = 'block';
+        contactForm.reset();
+        setTimeout(() => document.getElementById('contactSuccess').style.display = 'none', 3500);
+      }
+    });
+  }
+  const schema = {
+    "@context": "https://schema.org","@type":"Restaurant","name":"Nauti HQ & Grill","address":{"@type":"PostalAddress","streetAddress":"Hwy 1B","addressLocality":"Mount Standfast, Saint James","addressCountry":"BB"},"telephone":"+12468331208","servesCuisine":"Caribbean, Seafood, Grill","priceRange":"$$$","aggregateRating":{"@type":"AggregateRating","ratingValue":"4.6","reviewCount":"200"},"geo":{"@type":"GeoCoordinates","latitude":13.195,"longitude":-59.638}};
+  const script = document.createElement('script'); script.type = 'application/ld+json'; script.text = JSON.stringify(schema); document.head.appendChild(script);
+</script>
+</body>
+</html>
